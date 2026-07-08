@@ -27,8 +27,6 @@
   <img width="12" />
   <img src="https://skillicons.dev/icons?i=aws" height="40" alt="AWS logo" title="AWS" />
   <img width="12" />
-  <img src="https://skillicons.dev/icons?i=gcp" height="40" alt="GCP logo" title="Google Cloud" />
-  <img width="12" />
   <img src="https://skillicons.dev/icons?i=azure" height="40" alt="Azure logo" title="Azure" />
   <img width="12" />
   <img src="https://cdn.simpleicons.org/grafana/F46800" height="40" alt="Grafana logo" title="Grafana" />
